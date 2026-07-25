@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Yassine Ezzyani, Full-Stack Developer in Marrakech building thoughtful, reliable web products.">
+  <meta name="theme-color" content="#f4f2ec">
+  <title>Yassine Ezzyani — Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Yassine Ezzyani — Home">
+      <span class="brand-mark">YE</span>
+      <span class="brand-status"><i></i><span data-i18n="available">Available for opportunities</span></span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#toolbox" data-i18n="nav.tools">Skills</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="language-switcher" aria-label="Choose language">
+        <button type="button" data-lang="en" class="active">EN</button>
+        <button type="button" data-lang="fr">FR</button>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"/></svg>
+      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#toolbox" data-i18n="nav.tools">Skills</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span>01</span> <span data-i18n="hero.eyebrow">FULL-STACK DEVELOPER · MARRAKECH</span></p>
+        <h1 data-i18n="hero.title">I turn business needs into <em>useful digital products.</em></h1>
+        <p class="hero-intro" data-i18n="hero.intro">I build clean, responsive web experiences with thoughtful interfaces and practical full-stack logic.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work"><span data-i18n="hero.work">Explore my work</span><span aria-hidden="true">↘</span></a>
+          <a class="button button-ghost" href="#contact"><span data-i18n="hero.contact">Contact me</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <!-- <div class="hero-meta">
+          <div><strong>04</strong><span data-i18n="hero.projects">Featured projects</span></div>
+          <div><strong>Full</strong><span data-i18n="hero.stack">Stack approach</span></div>
+        </div> -->
+      </div>
+
+      <div class="portrait-wrap reveal" data-tilt>
+        <div class="portrait-orbit orbit-one"></div>
+        <div class="portrait-orbit orbit-two"></div>
+        <div class="portrait-card">
+          <div class="portrait-label"><span data-i18n="hero.focus">Focused on</span><strong data-i18n="hero.focusValue">Clean web apps</strong></div>
+          <img src="img/mypic-transparent.png" alt="Professional portrait of Yassine Ezzyani" width="1189" height="1323">
+          <span class="portrait-code">&lt;build /&gt;</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about"><span data-i18n="scroll">Scroll</span><i></i></a>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>02</span> <span data-i18n="about.label">ABOUT</span></p>
+        <h2 data-i18n="about.title">Building with purpose,<br><em>learning by doing.</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="lead" data-i18n="about.lead">I’m a full-stack developer who likes turning ideas into simple, sharp and usable web products.</p>
+          <p data-i18n="about.body">My portfolio focuses on the essentials: interface quality, responsive layouts, clean front-end work, back-end logic and details that make a product feel reliable.</p>
+          <p data-i18n="about.body2">I enjoy building things that look good, work smoothly and stay easy to improve.</p>
+        </div>
+        <div class="principles reveal">
+          <article><span>01</span><div><h3 data-i18n="about.p1.title">Clean interfaces</h3><p data-i18n="about.p1.body">Layouts that feel modern, readable and easy to use.</p></div></article>
+          <article><span>02</span><div><h3 data-i18n="about.p2.title">Practical code</h3><p data-i18n="about.p2.body">Front-end and back-end decisions that serve the product.</p></div></article>
+          <article><span>03</span><div><h3 data-i18n="about.p3.title">Smooth experience</h3><p data-i18n="about.p3.body">Responsive pages, useful interactions and polished details.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="section-heading split reveal">
+        <div>
+          <p class="eyebrow"><span>03</span> <span data-i18n="work.label">SELECTED IMPACT</span></p>
+          <h2 data-i18n="work.title">Selected<br><em>projects.</em></h2>
+        </div>
+        <p data-i18n="work.intro">A compact look at interfaces and web platforms I’ve designed or built.</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card reveal">
+          <div class="project-number">01</div>
+          <div class="project-visual project-image project-duo">
+            <img src="img/projects/crc-dark.webp" alt="CRC platform dark mode screenshot" loading="lazy" width="1600" height="1000">
+            <img src="img/projects/crc-light.webp" alt="CRC platform light mode screenshot" loading="lazy" width="1600" height="1000">
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-i18n="work.p1.type">REQUEST PLATFORM · DARK / LIGHT MODE</p>
+            <h3 data-i18n="work.p1.title">CRC Platform</h3>
+            <p data-i18n="work.p1.body">A centralized platform that collects and processes user requests coming from different connected websites and applications, with a switchable dark/light interface.</p>
+            <div class="tags"><span>Request Management</span><span>Dashboard</span><span>Dark / Light</span></div>
+          </div>
+        </article>
+
+        <article class="project-card project-card-alt reveal">
+          <div class="project-number">02</div>
+          <div class="project-visual project-image">
+            <img src="img/projects/menara-university.webp" alt="University platform project screenshot" loading="lazy" width="1600" height="1000">
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-i18n="work.p2.type">SUBSIDIARY WEBSITE · WEB DEVELOPMENT</p>
+            <h3 data-i18n="work.p2.title">Menara University</h3>
+            <p data-i18n="work.p2.body">A website developed for Menara University, a subsidiary of Groupe Menara Holding, presenting the entity through a clean and accessible web experience.</p>
+            <div class="tags"><span>Website</span><span>Responsive</span><span>Content</span></div>
+            <div class="project-actions">
+              <a class="button button-ghost" href="https://menara-universite.ma/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="work.visit">Visit site</span><span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-number">03</div>
+          <div class="project-visual project-image">
+            <img src="img/projects/portefolio.webp" alt="Portfolio website screenshot" loading="lazy" width="1600" height="1000">
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-i18n="work.p3.type">PERSONAL BRAND · PORTFOLIO</p>
+            <h3 data-i18n="work.p3.title">Developer Portfolio</h3>
+            <p data-i18n="work.p3.body">A modern bilingual portfolio with responsive layout, theme switching and smooth interactions.</p>
+            <div class="tags"><span>Portfolio</span><span>Responsive</span><span>Animation</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="toolbox section" id="toolbox">
+      <div class="section-heading split reveal">
+        <div>
+          <p class="eyebrow"><span>04</span> <span data-i18n="tools.label">TOOLBOX</span></p>
+          <h2 data-i18n="tools.title">The tools behind<br><em>the outcomes.</em></h2>
+        </div>
+        <p data-i18n="tools.intro">A full-stack toolkit for moving from an idea to a production-ready web experience.</p>
+      </div>
+      <div class="skill-grid reveal">
+        <article><span>01</span><h3 data-i18n="tools.front">Front-end</h3><p>HTML · CSS · JavaScript<br>React · Tailwind CSS · Bootstrap</p></article>
+        <article><span>02</span><h3 data-i18n="tools.back">Back-end</h3><p>PHP · Laravel<br>MySQL</p></article>
+        <article><span>03</span><h3 data-i18n="tools.mobile">Mobile</h3><p>Flutter<br>Responsive app thinking</p></article>
+        <article><span>04</span><h3 data-i18n="tools.delivery">Delivery</h3><p data-i18n="tools.deliveryList">Git · GitHub<br>Deployment · Optimization</p></article>
+        <article><span>05</span><h3 data-i18n="tools.languages">Languages</h3><p data-i18n="tools.languageList">Tamazight · Arabic<br>French · English</p></article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-inner reveal">
+        <p class="eyebrow"><span>05</span> <span data-i18n="contact.label">LET’S TALK</span></p>
+        <h2 data-i18n="contact.title">Have a problem worth<br><em>solving together?</em></h2>
+        <p data-i18n="contact.body">I’m always open to a thoughtful project, a new opportunity or a good conversation about the web.</p>
+        <a class="contact-email" href="mailto:yassineezzyani.dev@gmail.com">yassineezzyani.dev@gmail.com <span>↗</span></a>
+        <div class="contact-links">
+          <a href="mailto:yassineezzyani.dev@gmail.com"><span data-i18n="contact.email">Email me</span><small>yassineezzyani.dev@gmail.com</small></a>
+          <a href="#work"><span data-i18n="contact.projects">View projects</span><small>Selected work</small></a>
+          <div><span data-i18n="contact.location">Based in</span><small>Marrakech, Morocco</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand-mark" href="#home" aria-label="Back to top">YE</a>
+    <p>© <span id="year"></span> Yassine Ezzyani. <span data-i18n="footer">Built with care and curiosity.</span></p>
+    <a href="#home"><span data-i18n="backToTop">Back to top</span> ↑</a>
+  </footer>
+</body>
+</html>
